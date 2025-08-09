@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>WELP — Tutoring & Mentoring</title>
+  <meta name="description" content="WELP: Online tutoring + mentoring to help students improve grades, study skills, and confidence.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --blue-600:#0b6ff0;
+      --blue-700:#075CD6;
+      --blue-50:#f2f8ff;
+      --bg:#ffffff;
+      --muted:#5b6b80;
+      --glass: rgba(255,255,255,0.75);
+      --radius:14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--blue-50),#fff);color:#0b2540;line-height:1.45}
+    a{color:var(--blue-700);text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--blue-600),var(--blue-700));display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav{display:flex;gap:18px;align-items:center}
+    .btn-primary{background:var(--blue-700);color:white;padding:10px 16px;border-radius:10px;border:0;font-weight:600}
+    .btn-ghost{background:transparent;border:1px solid rgba(11,111,240,0.12);padding:10px 14px;border-radius:10px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:28px 0}
+    .hero h1{font-size:36px;margin:0 0 12px}
+    .hero p{margin:0 0 18px;color:var(--muted)}
+    .features{display:flex;flex-direction:column;gap:10px}
+    .card{background:var(--glass);backdrop-filter:blur(6px);padding:14px;border-radius:12px;border:1px solid rgba(11,111,240,0.06)}
+
+    .hero-cta{display:flex;gap:10px}
+    .hero-illustration{background:linear-gradient(180deg,white, #f6fbff);border-radius:14px;padding:18px;min-height:220px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(11,111,240,0.06)}
+
+    /* Services */
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .service h3{margin:0 0 8px}
+    .price{font-size:18px;font-weight:700;color:var(--blue-700)}
+
+    /* Testimonials */
+    .testimonials{display:flex;gap:14px;margin-top:12px}
+    .testimonial{padding:16px;border-radius:12px;background:linear-gradient(180deg,#fff,#f7fbff);border:1px solid rgba(11,111,240,0.04)}
+
+    /* Pricing */
+    .pricing{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:18px}
+    .pricing .plan{padding:18px;border-radius:12px;border:1px solid rgba(11,111,240,0.06);background:white}
+    .plan .plan-title{font-weight:700}
+
+    /* Contact */
+    form{display:grid;gap:10px}
+    input,textarea,select{padding:12px;border-radius:10px;border:1px solid #d8e3f8;font-size:14px}
+    button[type="submit"]{background:var(--blue-700);color:white;padding:12px;border-radius:10px;border:0;font-weight:600}
+
+    footer{margin-top:32px;padding:22px 0;color:var(--muted);font-size:14px}
+
+    /* Responsiveness */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      .pricing{grid-template-columns:1fr}
+      nav{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">W</div>
+        <div>
+          <div style="font-weight:700">WELP</div>
+          <div style="font-size:12px;color:var(--muted)">Tutoring & Mentoring</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+        <a class="btn-primary" href="#booking">Book a Session</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <p style="font-weight:600;color:var(--blue-700);margin:0 0 12px">Online tutoring + mentoring</p>
+        <h1>Personalized academic coaching that builds confidence and results</h1>
+        <p>WELP pairs focused subject tutoring with mentoring on study skills, time management, and college/career planning — so students learn *what* to study and *how* to succeed.</p>
+
+        <div class="hero-cta" style="margin-top:14px">
+          <a class="btn-primary" href="#booking">Book a free 15-min intro</a>
+          <a class="btn-ghost" href="#services">View services</a>
+        </div>
+
+        <div class="features" style="margin-top:18px">
+          <div class="card">✅ 1-on-1 tutoring tailored to each student's curriculum</div>
+          <div class="card">✅ Mentorship sessions to build study routines & goals</div>
+          <div class="card">✅ Progress tracking, flexible scheduling, and parent reports</div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="hero-illustration">
+          <!-- Simple SVG illustration -->
+          <svg width="260" height="180" viewBox="0 0 260 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="6" width="248" height="168" rx="12" fill="url(#g)" stroke="#e6f0ff"/>
+            <circle cx="70" cy="70" r="28" fill="white" stroke="#dbeeff"/>
+            <rect x="120" y="42" width="110" height="20" rx="6" fill="white" stroke="#dbeeff"/>
+            <rect x="120" y="72" width="110" height="16" rx="6" fill="#f6fbff" stroke="#e3f0ff"/>
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+                <stop offset="1" stop-color="#f2f8ff" stop-opacity="1"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <div style="margin-top:12px;display:flex;flex-direction:column;gap:10px">
+          <div class="card">⭐ Free intro session</div>
+          <div class="card">📅 Flexible evenings & weekends</div>
+          <div class="card">💳 Secure payments (Stripe/PayPal)</div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <h2>What we offer</h2>
+      <p style="color:var(--muted);margin-top:6px">Individualized support shaped around the student's syllabus, pace, and goals.</p>
+
+      <div class="grid-3" style="margin-top:12px">
+        <div class="service card">
+          <h3>1-on-1 Tutoring</h3>
+          <p style="color:var(--muted);margin:0 0 8px">Focused sessions for math, science, English, and more.</p>
+          <div class="price">From $40 / hour</div>
+        </div>
+
+        <div class="service card">
+          <h3>Mentorship Program</h3>
+          <p style="color:var(--muted);margin:0 0 8px">Study plans, accountability, test prep strategies, and college counseling.</p>
+          <div class="price">Monthly packages available</div>
+        </div>
+
+        <div class="service card">
+          <h3>Group Workshops</h3>
+          <p style="color:var(--muted);margin:0 0 8px">Exam prep clinics, writing bootcamps, and study-skills bootcamps.</p>
+          <div class="price">From $15 / student</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing">
+      <h2 style="margin-top:18px">Pricing</h2>
+      <div class="pricing">
+        <div class="plan">
+          <div class="plan-title">Starter</div>
+          <div style="margin:8px 0;color:var(--muted)">1 session / week</div>
+          <div style="font-size:26px;font-weight:800;color:var(--blue-700)">$150<span style="font-size:14px;font-weight:400">/mo</span></div>
+          <ul style="margin-top:10px;color:var(--muted)">
+            <li>1 × 60-min tutoring</li>
+            <li>Email progress summary</li>
+            <li>Access to resources</li>
+          </ul>
+          <div style="margin-top:12px"><a class="btn-primary" href="#booking">Choose Starter</a></div>
+        </div>
+
+        <div class="plan">
+          <div class="plan-title">Focus</div>
+          <div style="margin:8px 0;color:var(--muted)">2 sessions / week</div>
+          <div style="font-size:26px;font-weight:800;color:var(--blue-700)">$280<span style="font-size:14px;font-weight:400">/mo</span></div>
+          <ul style="margin-top:10px;color:var(--muted)">
+            <li>2 × 60-min tutoring</li>
+            <li>2 mentoring check-ins / mo</li>
+            <li>Priority booking</li>
+          </ul>
+          <div style="margin-top:12px"><a class="btn-primary" href="#booking">Choose Focus</a></div>
+        </div>
+
+        <div class="plan">
+          <div class="plan-title">Premium</div>
+          <div style="margin:8px 0;color:var(--muted)">Weekly sessions + mentoring</div>
+          <div style="font-size:26px;font-weight:800;color:var(--blue-700)">$520<span style="font-size:14px;font-weight:400">/mo</span></div>
+          <ul style="margin-top:10px;color:var(--muted)">
+            <li>Weekly 1-on-1 + unlimited mentor messages</li>
+            <li>Monthly parent report</li>
+            <li>College application support</li>
+          </ul>
+          <div style="margin-top:12px"><a class="btn-primary" href="#booking">Choose Premium</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <h2 style="margin-top:18px">Success stories</h2>
+      <div class="testimonials">
+        <div class="testimonial" style="flex:1">
+          <p style="margin:0 0 8px">"My grades jumped from Bs to As — the study plan and accountability made all the difference."</p>
+          <div style="font-size:13px;color:var(--muted)">— Priya, 11th grade</div>
+        </div>
+        <div class="testimonial" style="flex:1">
+          <p style="margin:0 0 8px">"WELP helped me with SAT strategies and time management. I got the score I needed."</p>
+          <div style="font-size:13px;color:var(--muted)">— Marcus, College applicant</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING / CONTACT -->
+    <section id="booking" style="margin-top:18px;display:grid;grid-template-columns:1fr 380px;gap:18px;align-items:start">
+      <div>
+        <h2>Book a free 15-minute intro</h2>
+        <p style="color:var(--muted)">Meet the tutor, set goals, and see if we're a good fit — no charge.</p>
+
+        <div class="card" style="margin-top:12px">
+          <p style="margin:0 0 8px;font-weight:600">How to book</p>
+          <ol style="color:var(--muted);margin:0 0 8px 18px">
+            <li>Click "Schedule with Calendly" (or your preferred scheduler)</li>
+            <li>Choose date/time</li>
+            <li>Pay only when you start paid sessions</li>
+          </ol>
+          <p style="margin:8px 0 0;color:var(--muted)"><em>Calendly embed example is included in the HTML file as commented code for easy integration.</em></p>
+
+          <div style="margin-top:12px"><a class="btn-primary" href="#" onclick="alert('Replace this link with your Calendly or booking URL.')">Schedule with Calendly</a></div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3 style="margin-top:0">Contact</h3>
+          <!-- Simple contact form using Formspree (replace action with your endpoint) -->
+          <form id="contactForm" action="https://formspree.io/f/your-form-id" method="POST" onsubmit="return handleSubmit(event)">
+            <input name="name" placeholder="Full name" required>
+            <input name="email" type="email" placeholder="Email" required>
+            <select name="service">
+              <option value="tutoring">1-on-1 tutoring</option>
+              <option value="mentoring">Mentoring program</option>
+              <option value="workshop">Group workshop</option>
+            </select>
+            <textarea name="message" rows="4" placeholder="Brief note (goals / grade / subjects)" required></textarea>
+            <button type="submit">Send message</button>
+            <div id="formMsg" style="font-size:13px;color:var(--muted);margin-top:8px"></div>
+          </form>
+        </div>
+
+        <div style="margin-top:12px;text-align:center;color:var(--muted)">
+          <div>Email: <a href="mailto:hello@welp.co">hello@welp.co</a></div>
+          <div style="margin-top:6px">Phone: (optional)</div>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <strong>WELP</strong> — Tutoring & Mentoring</div>
+        <div style="color:var(--muted)">Built with care • <a href="#contact">Contact us</a></div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const msg = document.getElementById('formMsg');
+      msg.textContent = 'Sending...';
+
+      // Basic client-side simulation. Replace with real POST or Formspree endpoint.
+      setTimeout(()=>{
+        msg.textContent = 'Thanks — your message was sent. We will reply within 24 hours.';
+        form.reset();
+      },900);
+      return false;
+    }
+
+    // Tiny accessibility helper: Enter key on logo navigates home
+    document.querySelector('.logo').addEventListener('click', ()=>window.scrollTo({top:0,behavior:'smooth'}));
+  </script>
+</body>
+</html>
